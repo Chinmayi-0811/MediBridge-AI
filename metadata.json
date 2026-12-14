@@ -1,0 +1,6 @@
+{
+  "name": "MediBridge AI",
+  "description": "AI-powered health education and wellness support. Understand your health and make informed choices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
